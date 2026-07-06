@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+    rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/global.css') }}?v=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}?v=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/historia.css') }}?v=3" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/animation.css') }}" />
+
+  <title>História</title>
+</head>
+
+<body class="bodyFormatHis">
+
+  <nav class="menu">
+    <a href="{{ url_for('index') }}">Início</a>
+    <a href="{{ url_for('historia') }}" style="color: #ffd600; text-shadow: 0 0 6px #ffd600;">História</a>
+    <a href="{{ url_for('personagens') }}">Personagens</a>
+    <a href="{{ url_for('especies') }}">Espécies</a>
+  </nav>
+
+  <div class="centroMain">
+    <h1 class="tituloPrincipal">📚 Cronologia e História 📚</h1>
+
+    <div class="textMain" style="text-align: left;">
+
+      <h2 class="subtituloHis">🌟 Dragon Ball</h2>
+      <p>
+        A história começa acompanhando Son Goku, um garoto extremamente forte
+        que vive isolado nas montanhas. Sua vida muda quando ele conhece
+        Bulma, que está procurando as Esferas do Dragão, objetos místicos
+        capazes de realizar um desejo quando reunidos. Durante essa jornada,
+        Goku conhece vários amigos, enfrenta rivais, aprende artes marciais e
+        participa de torneios. Essa fase da história tem um grande foco em
+        aventura, exploração do mundo e no crescimento de Goku como lutador e
+        pessoa.
+      </p>
+      <div class="containerImagemHis">
+        <img id="DBC" src="{{ url_for('static', filename='img/DBC.jpg') }}" alt="Dragon Ball" class="imgHis" />
+      </div>
+
+      <h2 class="subtituloHis">💥 Dragon Ball Z</h2>
+      <p>
+        Em Dragon Ball Z, a história se torna muito mais intensa e focada em
+        batalhas. Novos inimigos extremamente poderosos aparecem e colocam a
+        Terra e até o universo em perigo. Durante essa fase, Goku descobre
+        mais sobre sua origem e enfrenta desafios cada vez maiores ao lado de
+        seus amigos. Os personagens precisam treinar constantemente, superar
+        seus próprios limites e trabalhar juntos para proteger o planeta. Essa
+        parte da saga é conhecida por suas lutas épicas, transformações
+        poderosas e momentos marcantes.
+      </p>
+      <div class="containerImagemHis">
+        <img id="DBZ" src="{{ url_for('static', filename='img/DBZ.jpg') }}" alt="Dragon Ball Z" class="imgHis" />
+      </div>
+
+      <h2 class="subtituloHis">🌌 Dragon Ball Super</h2>
+      <p>
+        Dragon Ball Super continua a história após os grandes acontecimentos
+        de Dragon Ball Z e expande ainda mais o universo da série. Nessa fase,
+        Son Goku e seus amigos passam a lidar com ameaças muito maiores,
+        envolvendo deuses, múltiplos universos e novos níveis de poder. A
+        série apresenta personagens importantes como Beerus, o Deus da
+        Destruição, e seu mentor Whis, que introduzem novas regras e conceitos
+        sobre o equilíbrio do universo. Ao longo da história, acontecem
+        grandes batalhas e torneios entre diferentes universos, onde os
+        lutadores precisam superar seus limites para proteger não apenas a
+        Terra, mas a existência de universos inteiros. Dragon Ball Super
+        mistura ação intensa, novas transformações e momentos leves, ampliando
+        la escala e a mitologia da franquia.
+      </p>
+      <div class="containerImagemHis">
+        <img id="DBS" src="{{ url_for('static', filename='img/DBS.jpg') }}" alt="Dragon Ball Super" class="imgHis" />
+      </div>
+
+      <h2 class="subtituloHis">🌀 Dragon Ball Daima</h2>
+      <p>
+        Dragon Ball Daima apresenta uma nova aventura dentro do universo da
+        franquia. A história envolve um acontecimento misterioso que afeta
+        vários personagens importantes e leva os heróis a uma jornada
+        diferente do que estavam acostumados. A série mistura elementos de
+        aventura, exploração e batalhas, trazendo um clima que lembra o
+        espírito do Dragon Ball clássico, mas com novos desafios, mistérios e
+        cenários.
+      </p>
+      <div class="containerImagemHis">
+        <img id="DBD" src="{{ url_for('static', filename='img/DBD.webp') }}" alt="Dragon Ball Daima" class="imgHis" />
+      </div>
+
+      <h2 class="subtituloHis">🎬 Filmes Canônicos</h2>
+      <p>
+        Além das séries, alguns filmes fazem parte da história oficial da
+        franquia e expandem os acontecimentos do anime. Entre eles estão
+        Dragon Ball Super: Battle of Gods, Dragon Ball Super: Broly e Dragon
+        Ball Super: Super Hero. Esses filmes introduzem novos personagens,
+        novas ameaças e aprofundam aspectos importantes do universo de Dragon
+        Ball, mantendo conexão direta com os eventos mostrados nas séries.
+      </p>
+      <div class="containerImagemHis">
+        <img id="DBSB" src="{{ url_for('static', filename='img/DBSB.jpg') }}" alt="Filmes Canônicos" class="imgHis" />
+      </div>
+
+    </div>
+  </div>
+
+</body>
+
+</html>

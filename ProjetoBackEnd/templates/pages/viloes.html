@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vilões</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/global.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/personagens.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/viloes.css') }}" />
+</head>
+<body class="bodyFormatPer">
+
+  <nav class="menu">
+    <a href="{{ url_for('index') }}">Início</a>
+    <a href="{{ url_for('historia') }}">História</a>
+    <a href="{{ url_for('personagens') }}">Personagens</a>
+    <a href="{{ url_for('especies') }}">Espécies</a>
+  </nav>
+
+  <div class="centroMain">
+    <div class="blocoBotoes">
+      <a href="{{ url_for('herois') }}" class="btnViloes">Ver Heróis</a>
+    </div>
+
+    <h1 class="tituloH">Vilões</h1>
+
+    <div class="listaVertical">
+      <div class="cardHeroi">
+        <h3>Pilaf</h3>
+        <img src="{{ url_for('static', filename='img/pilaf.png') }}" class="imgFiltro" />
+        <p>O imperador cômico que busca obsessivamente as Esferas do Dragão.</p>
+      </div>
+
+      <div class="cardHeroi">
+        <h3>Freeza</h3>
+        <img src="{{ url_for('static', filename='img/frieza.png') }}" class="imgFiltro" />
+        <p>O imperador cruel do universo e um tirano impiedoso.</p>
+      </div>
+
+      <div class="cardHeroi">
+        <h3>Cell</h3>
+        <img src="{{ url_for('static', filename='img/cell.png') }}" class="imgFiltro" />
+        <p>A criação suprema projetada para ser o guerreiro perfeito.</p>
+      </div>
+
+      <div class="cardHeroi">
+        <h3>Kid Majin Boo</h3>
+        <img src="{{ url_for('static', filename='img/Kid_Boo.png') }}" class="imgFiltro" />
+        <p>Uma força mágica e caótica de destruição pura.</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

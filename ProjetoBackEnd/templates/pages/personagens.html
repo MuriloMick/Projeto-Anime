@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personagens</title>
+  
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/global.css') }}?v=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}?v=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/personagens.css') }}?v=5" />
+</head>
+<body class="bodyFormatPer">
+
+  <nav class="menu">
+    <a href="{{ url_for('index') }}">Início</a>
+    <a href="{{ url_for('historia') }}">História</a>
+    <a href="{{ url_for('personagens') }}" style="color: #ffd600; text-shadow: 0 0 6px #ffd600;">Personagens</a>
+    <a href="{{ url_for('especies') }}">Espécies</a>
+  </nav>
+
+  <div class="centroMain">
+    <div class="blocoBotoes">
+      <a href="{{ url_for('herois') }}" class="btnHerois">Heróis</a>
+      <a href="{{ url_for('viloes') }}" class="btnViloes">Vilões</a>
+    </div>
+
+    <div class="containerSelecao">
+      <div class="cardPersonagem">
+        <img src="{{ url_for('static', filename='img/goku.webp') }}" alt="Goku" class="imgFiltro" />
+      </div>
+
+      <div class="cardPersonagem">
+        <img src="{{ url_for('static', filename='img/frieza.png') }}" alt="Freeza" class="imgFiltro" />
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

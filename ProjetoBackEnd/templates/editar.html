@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/global.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/perfil.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/animation.css') }}">
+  
+  <title>Editar Perfil</title>
+
+  <style>
+    /* Estilos específicos para o formulário de edição */
+    .formEditar {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+      text-align: left;
+    }
+    .formEditar label {
+      font-weight: bold;
+      color: #333;
+    }
+    .formEditar input {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .formEditar input:focus {
+      outline: none;
+      border-color: #ffcc00;
+      box-shadow: 0 0 5px rgba(255, 204, 0, 0.5);
+    }
+  </style>
+</head>
+<body class="bodyFormatMain">
+
+  <nav class="menu">
+    <a href="{{ url_for('index') }}">Início</a>
+    <a href="{{ url_for('perfil') }}">Voltar ao Perfil</a>
+  </nav>
+
+  <div class="perfilContainer">
+    <h1 class="tituloPrincipal borderS">✏️ Editar Perfil</h1>
+    
+    <form action="/editar" method="POST" enctype="multipart/form-data" class="formEditar">
+      
+      <div class="divFotoEditar">
+        <label>Foto de Perfil Atual:</label>
+        <img src="{{ url_for('static', filename='uploads/' + user['foto']) }}" class="perfilImgThumbnail" alt="Sua foto atual" />
+        <label for="foto" class="labelFoto">Escolher Nova Foto:</label>
+        <input type="file" id="foto" name="foto" accept="image/*" class="inputFoto">
+      </div>
+
+      <div>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" value="{{ user['nome'] }}" required>
+      </div>
+
+      <div>
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" value="{{ user['email'] }}" required>
+      </div>
+      
+      <div class="perfilButtons" style="margin-top: 30px;">
+        <button type="submit" class="btnSaiyajin">Salvar Alterações</button>
+        <a href="/perfil" class="btnVilao">Cancelar</a>
+      </div>
+      
+    </form>
+  </div>
+
+</body>
+</html>

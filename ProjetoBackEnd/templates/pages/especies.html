@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+    rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/global.css') }}?v=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}?v=1" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/especies.css') }}?v=3" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/animation.css') }}" />
+
+  <title>Espécies</title>
+</head>
+
+<body class="bodyFormatEsp">
+
+  <nav class="menu">
+    <a href="{{ url_for('index') }}">Início</a>
+    <a href="{{ url_for('historia') }}">História</a>
+    <a href="{{ url_for('personagens') }}">Personagens</a>
+    <a href="{{ url_for('especies') }}" style="color: #ffd600; text-shadow: 0 0 6px #ffd600;">Espécies</a>
+  </nav>
+
+  <div class="centroMain">
+    <h1 class="tituloPrincipal">🧬 Espécies do Universo 🧬</h1>
+
+    <div class="textMain" style="text-align: left;">
+
+      <h2 class="tituloEspecie">💥 Saiyajins</h2>
+      <p style="margin-bottom: 25px;">
+        Uma raça de guerreiros extremamente poderosos e orgulhosos, conhecidos por sua habilidade inata de combate e
+        pela capacidade de aumentar drasticamente seus poderes após se recuperarem de ferimentos graves (efeito Zenkai).
+        Eles possuem caudas e conseguem se transformar em macacos gigantes (Ozaru) sob a lua cheia, além das lendárias
+        transformações de Super Saiyajin.
+      </p>
+
+      <h2 class="tituloEspecie">🟢 Namekuseijins</h2>
+      <p style="margin-bottom: 25px;">
+        Originários do Planeta Namek, são seres pacíficos de pele verde que possuem incríveis habilidades místicas e de
+        suporte. Eles são os criadores originais das Esferas do Dragão e têm a capacidade única de regenerar partes do
+        corpo decepadas instantaneamente, além de esticarem seus membros durante batalhas.
+      </p>
+
+      <h2 class="tituloEspecie">🌍 Terráqueos</h2>
+      <p style="margin-bottom: 25px;">
+        Os habitantes nativos da Terra. Embora a maioria não possua poderes extraordinários como os Saiyajins, alguns
+        indivíduos conseguem treinar arduamente para dominar o uso do Ki, voar e disparar rajadas de energia.
+        Personagens como Kuririn, Tenshinhan e Yamcha representam o ápice do potencial marcial humano.
+      </p>
+
+      <h2 class="tituloEspecie">🥶 Raça do Freeza</h2>
+      <p style="margin-bottom: 25px;">
+        Uma linhagem misteriosa de mutantes espaciais incrivelmente poderosos e cruéis. Os membros dessa espécie
+        conseguem sobreviver no vácuo do espaço e possuem diversas formas de metamorfose para controlar e ocultar o seu
+        imenso poder destrutivo, além de mutações recentes como as formas "Golden" e "Black".
+      </p>
+
+      <h2 class="tituloEspecie">🤖 Androides e Bioandroides</h2>
+      <p style="margin-bottom: 25px;">
+        Seres criados ou modificados artificialmente por meio da ciência. Eles variam entre humanos ciberneticamente
+        modificados (como os Androides 17 e 18), inteligências artificiais puras (Androide 16) e bioandroides criados a
+        partir do DNA dos guerreiros mais fortes do universo (como Cell). Possuem energia ilimitada ou a capacidade de
+        absorver o Ki dos oponentes.
+      </p>
+
+      <h2 class="tituloEspecie">🔮 Raça Majin</h2>
+      <p style="margin-bottom: 25px;">
+        Uma raça de criaturas mágicas associadas a forças caóticas. O membro mais famoso é Majin Boo, uma entidade
+        primordial. Eles possuem corpos maleáveis parecidos com chiclete, o que lhes confere regeneração absoluta,
+        elasticidade extrema e a capacidade única de transformar seus oponentes em doces para absorver seus poderes.
+      </p>
+
+      <h2 class="tituloEspecie">✨ Shin-jins (Deuses)</h2>
+      <p style="margin-bottom: 25px;">
+        Uma raça divina originária do planeta Kaishin. Eles nascem de frutos de árvores mágicas e são os únicos
+        elegíveis para se tornarem os Senhores Kaios e os deuses da criação conhecidos como Kaioshins. Possuem uma
+        expectativa de vida de milhões de anos, grandes poderes mágicos e capacidade de cura.
+      </p>
+
+      <h2 class="tituloEspecie">👽 Yardratianos</h2>
+      <p style="margin-bottom: 10px;">
+        Habitantes do Planeta Yardrat, conhecidos pelo domínio de técnicas incríveis de controle do espírito (Ki). Eles
+        foram os responsáveis por abrigar Goku após a explosão do Planeta Namek e lhe ensinaram a famosa técnica do
+        Teletransporte (Shunkan Ido). Controlam também habilidades de clonagem e gigantismo.
+      </p>
+
+    </div>
+  </div>
+
+</body>
+
+</html>

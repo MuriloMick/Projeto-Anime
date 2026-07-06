@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+    rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/global.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/animation.css') }}" />
+
+  <title>Início</title>
+</head>
+
+<body class="bodyFormatMain">
+
+  <nav class="menu">
+    <a href="{{ url_for('index') }}" style="color: #ffd600; text-shadow: 0 0 6px #ffd600;">Início</a>
+    <a href="{{ url_for('historia') }}">História</a>
+    <a href="{{ url_for('personagens') }}">Personagens</a>
+    <a href="{{ url_for('especies') }}">Espécies</a>
+  </nav>
+
+  <div class="centroMain">
+    <h1 class="tituloPrincipal">🏠 Bem vindo 🏠</h1>
+
+    <p class="textMain">
+      <span class="formatEsp">❗ Site informativo sobre Dragon Ball ❗</span>
+      <br /><br />
+      Este site foi desenvolvido com o objetivo de apresentar informações
+      básicas sobre o famoso anime Dragon Ball. A proposta é oferecer um
+      espaço simples, organizado e fácil de navegar, onde os visitantes
+      possam conhecer um pouco mais sobre a história, os personagens e as
+      espécies que aparecem no universo da série.
+      <br /><br />
+      O layout do site é simples e intuitivo, com um menu principal
+      localizado na parte superior da página. Esse menu permite que o
+      usuário acesse rapidamente as diferentes seções do conteúdo. As opções
+      disponíveis são: Início, História, Personagens e Espécies.
+      <br /><br />
+      Na página Início, o visitante encontra uma breve apresentação sobre o
+      anime Dragon Ball, explicando sua importância na cultura pop e
+      apresentando uma visão geral do universo criado por Akira Toriyama.
+      Essa seção funciona como uma introdução para quem deseja começar a
+      explorar o conteúdo do site.
+      <br /><br />
+      A seção História apresenta um resumo da narrativa do anime, desde as
+      aventuras iniciais de Goku quando criança até as grandes batalhas que
+      marcam a evolução da série. O objetivo dessa parte é contextualizar o
+      visitante sobre o enredo principal e os acontecimentos mais
+      importantes.
+      <br /><br />
+      No menu Personagens, são apresentados alguns dos personagens mais
+      conhecidos da série, como Goku, Vegeta, Gohan e outros aliados e
+      adversários importantes. Cada personagem possui uma pequena descrição
+      com suas características, habilidades e papel na história.
+      <br /><br />
+      Por fim, a seção Espécies explica as diferentes raças que existem no
+      universo de Dragon Ball, como Saiyajins, Namekuseijins, Humanos e
+      outras espécies que aparecem ao longo da série. Essa parte ajuda o
+      visitante a entender melhor as origens e diferenças entre os
+      personagens.
+      <br /><br />
+      De forma geral, o site foi pensado para ser um espaço informativo e
+      acessível, reuniendo conteúdos básicos sobre Dragon Ball de maneira
+      clara e organizada para fãs e novos espectadores do anime.
+    </p>
+  </div>
+
+  <div style="position: fixed; bottom: 20px; right: 20px; display: flex; gap: 10px; z-index: 1000;">
+    <a href="{{ url_for('cadastro') }}"
+      style="text-decoration: none; background-color: white; color: black; padding: 10px 20px; border-radius: 8px; font-weight: bold; border: 1px solid #ccc; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">⚡
+      Cadastrar</a>
+    <a href="{{ url_for('login') }}"
+      style="text-decoration: none; background-color: white; color: black; padding: 10px 20px; border-radius: 8px; font-weight: bold; border: 1px solid #ccc; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">🔥
+      Login</a>
+  </div>
+
+</body>
+
+</html>

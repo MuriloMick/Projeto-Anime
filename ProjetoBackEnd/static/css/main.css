@@ -1,0 +1,159 @@
+.bodyFormatMain {
+  background-image: url('../img/MainBg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  position: relative;
+}
+
+.centroMain {
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 20px;
+  padding: 25px 30px;
+  position: absolute;
+  top: 50%;
+  left: 54%;
+  transform: translate(-50%, -50%);
+  width: 48%; 
+  max-width: 750px;
+  max-height: 85vh; 
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(4px);
+  box-sizing: border-box;
+}
+
+
+.textMain {
+  background-color: white;
+  border: 2px solid #555;
+  border-radius: 15px;
+  padding: 25px;
+  width: 100%;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.6;
+  box-sizing: border-box;
+  overflow-y: auto; 
+  max-height: 60vh; 
+}
+
+.textMain::-webkit-scrollbar {
+  width: 8px;
+}
+.textMain::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+.textMain::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 10px;
+}
+.textMain::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+.tituloPrincipal {
+  font-size: 30px;
+  margin-top: 0;
+  margin-bottom: 15px;
+  padding: 8px 25px;
+  background-color: white;
+  border: 3px solid black;
+  border-radius: 12px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.formatEsp {
+  font-weight: bold;
+  font-size: 20px;
+  color: #333;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.formularioDb {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-sizing: border-box;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.inputGroup label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.inputGroup input[type="text"],
+.inputGroup input[type="email"],
+.inputGroup input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #555;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+  background-color: white;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.inputGroup input:focus {
+  border-color: #ffd600;
+  box-shadow: 0 0 8px rgba(255, 214, 0, 0.4);
+  outline: none;
+}
+
+.fileGroup {
+  background-color: #f9f9f9;
+  border: 2px dashed #999;
+  border-radius: 8px;
+  padding: 15px;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.fileLabel {
+  margin-bottom: 8px !important;
+  color: #555;
+}
+
+.btnEnviarCad {
+  width: 100%;
+  background-color: #ffd600;
+  color: black;
+  border: 2px solid black;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.1s, background-color 0.2s;
+}
+
+.btnEnviarCad:hover {
+  background-color: #e6c000;
+  transform: scale(1.02);
+}
+
+.btnEnviarCad:active {
+  transform: scale(0.98);
+}

@@ -1,0 +1,163 @@
+nav a {
+  text-decoration: none;
+  color: black;
+}
+
+nav a:hover {
+  text-decoration: none;
+  animation: animationMenu 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes animationMenu {
+  0% {
+    transform: scale(1);
+    color: #ffd600;
+    text-shadow: 0 0 6px #ffd600;
+  }
+
+  50% {
+    transform: scale(1.05);
+    color: #ffea80;
+    text-shadow: 0 0 14px #ffea80;
+  }
+
+  100% {
+    transform: scale(1);
+    color: #c7a500;
+    text-shadow: 0 0 8px #c7a500;
+  }
+}
+
+@keyframes animationSsj {
+  0% {
+    text-shadow: 0 0 6px #ffd600;
+    border-color: #ffd600;
+  }
+
+  50% {
+    text-shadow: 0 0 14px #ffea80;
+    border-color: #ffea80;
+  }
+
+  100% {
+    text-shadow: 0 0 8px #c7a500;
+    border-color: #c7a500;
+  }
+}
+
+@keyframes animationNamek {
+  0% {
+    text-shadow: 0 0 6px #4caf50;
+    border-color: #4caf50;
+  }
+
+  50% {
+    text-shadow: 0 0 14px #7cff5b;
+    border-color: #7cff5b;
+  }
+
+  100% {
+    text-shadow: 0 0 8px #2e7d32;
+    border-color: #2e7d32;
+  }
+}
+
+@keyframes animationHum {
+  0% {
+    text-shadow: 0 0 6px gray;
+    border-color: gray;
+  }
+
+  50% {
+    text-shadow: 0 0 14px lightgray;
+    border-color: lightgray;
+  }
+
+  100% {
+    text-shadow: 0 0 8px darkgray;
+    border-color: darkgray;
+  }
+}
+
+@keyframes animationDivin {
+  0% {
+    text-shadow: 0 0 6px #4A148C;
+    border-color: #4A148C;
+  }
+
+  50% {
+    text-shadow: 0 0 14px #7B1FA2;
+    border-color: #7B1FA2;
+  }
+
+  100% {
+    text-shadow: 0 0 8px #311B92;
+    border-color: #311B92;
+  }
+}
+
+@keyframes animationHero {
+  0% {
+    text-shadow: 0 0 6px #2979ff;
+    border-color: #2979ff;
+  }
+
+  50% {
+    text-shadow: 0 0 14px #82b1ff;
+    border-color: #82b1ff;
+  }
+
+  100% {
+    text-shadow: 0 0 8px #0039cb;
+    border-color: #0039cb;
+  }
+}
+
+@keyframes animationVil {
+  0% {
+    text-shadow: 0 0 6px #ff2a2a;
+    border-color: #ff2a2a;
+  }
+
+  50% {
+    text-shadow: 0 0 14px #ff8a80;
+    border-color: #ff8a80;
+  }
+
+  100% {
+    text-shadow: 0 0 8px #c40000;
+    border-color: #c40000;
+  }
+}
+
+.borderN {
+  animation: animationNamek 1.5s ease-in-out infinite alternate;
+}
+
+.borderS {
+  animation: animationSsj 1.5s ease-in-out infinite alternate;
+}
+
+.borderH {
+  animation: animationHum 1.5s ease-in-out infinite alternate;
+}
+
+.borderD {
+  animation: animationDivin 1.5s ease-in-out infinite alternate;
+}
+
+.borderHer {
+  animation: animationHero 1.5s ease-in-out infinite alternate;
+}
+
+.borderVil {
+  animation: animationVil 1.5s ease-in-out infinite alternate;
+}
+
+#persButtonH {
+  animation: animationSsj 1.5s ease-in-out infinite alternate;
+}
+
+#persButtonV {
+  animation: animationDivin 1.5s ease-in-out infinite alternate;
+}

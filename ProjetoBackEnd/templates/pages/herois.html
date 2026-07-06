@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heróis</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/global.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/personagens.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/herois.css') }}" />
+</head>
+
+<body class="bodyFormatPer">
+
+  <nav class="menu">
+    <a href="{{ url_for('index') }}">Início</a>
+    <a href="{{ url_for('historia') }}">História</a>
+    <a href="{{ url_for('personagens') }}">Personagens</a>
+    <a href="{{ url_for('especies') }}">Espécies</a>
+  </nav>
+
+  <div class="centroMain">
+    <div class="blocoBotoes">
+      <a href="{{ url_for('viloes') }}" class="btnViloes">Ver Vilões</a>
+    </div>
+
+    <h1 class="tituloH">Heróis</h1>
+
+    <div class="listaVertical">
+      <div class="cardHeroi">
+        <h3>Son Goku</h3>
+        <img src="{{ url_for('static', filename='img/Goku.webp') }}" class="imgFiltro" />
+        <p>Goku é o coração de Dragon Ball. Ele começa como um garoto simples,
+          curioso e absurdamente forte, que só quer comer bem, treinar e se
+          divertir lutando. Com o tempo, essa paixão por desafios o leva muito
+          além do que qualquer um imaginaria. Sempre com um sorriso no rosto,
+          Goku encara batalhas impossíveis como oportunidades de ficar mais
+          forte. Ele acredita nos amigos, respeita até seus rivais e nunca
+          foge de um desafio — especialmente quando alguém precisa ser
+          protegido. Mais do que o guerreiro mais poderoso, Goku representa a
+          ideia de que sempre dá pra ir além, não importa o quão difícil
+          pareça. 💥
+        </p>
+      </div>
+
+      <div class="cardHeroi">
+        <h3>Kuririn</h3>
+        <img src="{{ url_for('static', filename='img/krillin.png') }}" class="imgFiltro" />
+        <p>Kuririn é a prova de que coragem vale tanto quanto força. Mesmo
+          sendo humano, ele treina ao lado dos guerreiros mais poderosos do
+          universo e nunca recua quando seus amigos precisam dele. Engraçado,
+          leal e inteligente, Kuririn usa estratégia e experiência para
+          compensar a diferença de poder. Ele pode não ser o mais forte, mas é
+          um dos mais determinados — sempre lutando, apoiando e protegendo
+          quem ama. Kuririn representa o lado mais humano de Dragon Ball:
+          medo, superação e bravura andando juntos, mesmo quando as chances
+          parecem impossíveis. 💪✨</p>
+      </div>
+
+      <div class="cardHeroi">
+        <h3>Yamcha</h3>
+        <img src="{{ url_for('static', filename='img/yamcha.png') }}" class="imgFiltro" />
+        <p>Yamcha começou como um sobrevivente durão do deserto e acabou se
+          tornando um dos primeiros grandes aliados de Goku. Carismático,
+          confiante (às vezes até demais 😅) e apaixonado por artes marciais,
+          ele sempre esteve presente quando a Terra precisou. Mesmo quando
+          fica longe do topo do poder, Yamcha nunca perde sua coragem nem seu
+          espírito de lutador. Ele representa aqueles que continuam tentando,
+          mesmo sabendo que o desafio é enorme. Yamcha é a lembrança de que,
+          em Dragon Ball, não é só sobre vencer — é sobre estar lá, lutar e
+          não desistir. 🥋🔥
+        </p>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
